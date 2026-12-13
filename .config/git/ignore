@@ -14,7 +14,9 @@ tags*
 .dotfiles
 .venv
 **/.claude
+**/.codex
 .justfile
 .worktrees
 
 **/.claude/settings.local.json
+**/.codex/config.local.toml
